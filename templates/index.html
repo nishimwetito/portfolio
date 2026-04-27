@@ -26,7 +26,7 @@
             --bg-primary: #0a0e1a;
             --bg-secondary: #111827;
             --bg-card: #1a2332;
-            --primary: #0ea5e9;
+            --primary: #3896c1;
             --primary-dark: #0284c7;
             --primary-glow: rgba(14, 165, 233, 0.3);
             --text-primary: #f1f5f9;
@@ -213,7 +213,7 @@
             border-color: var(--primary);
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
         }
-
+{% comment %} 
         /* ========================================
            SKILL BARS
         ======================================== */
@@ -239,8 +239,99 @@
             background: linear-gradient(90deg, var(--primary), #38bdf8);
             border-radius: 10px;
             transition: width 1s ease;
-        }
+        } {% endcomment %}
 
+            /* Skills Section Custom Styles - Clean & Modern */
+    .skill-card {
+        background: linear-gradient(145deg, #242536, #1c1d2b);
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(14, 165, 233, 0.1);
+    }
+    
+    .skill-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        border-color: rgba(14, 165, 233, 0.3);
+    }
+    
+    .skill-icon {
+        width: 55px;
+        height: 55px;
+        background: rgba(14, 165, 233, 0.12);
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #0ea5e9;
+    }
+    
+    .badge.bg-primary.bg-opacity-10 {
+        background-color: rgba(14, 165, 233, 0.15) !important;
+        color: #0ea5e9 !important;
+        font-weight: 500;
+        font-size: 0.75rem;
+    }
+    
+    .skill-description {
+        color: #a9a9b4;
+        line-height: 1.4;
+    }
+    
+    .tech-tag {
+        background: rgba(14, 165, 233, 0.08);
+        color: #cbd5e1;
+        padding: 6px 14px;
+        border-radius: 30px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        border: 1px solid rgba(14, 165, 233, 0.2);
+    }
+    
+    .tech-tag:hover {
+        background: rgba(14, 165, 233, 0.2);
+        color: #0ea5e9;
+        transform: translateY(-2px);
+    }
+    
+    .border-top {
+        border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    }
+    
+    .text-primary {
+        color: #0ea5e9 !important;
+    }
+    
+    .text-muted {
+        color: #94a3b8 !important;
+    }
+    
+    .text-success {
+        color: #10b981 !important;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .skill-card {
+            padding: 1.5rem;
+        }
+        
+        .skill-icon {
+            width: 45px;
+            height: 45px;
+        }
+        
+        .skill-icon i {
+            font-size: 1.5rem;
+        }
+        
+        .tech-tag {
+            font-size: 0.75rem;
+            padding: 4px 10px;
+        }
+    }
      /* ========================================
      SIMPLE HERO SECTION
 ======================================== */
@@ -416,8 +507,8 @@
                 <h1 class="display-3 fw-bold text-white mb-3">NISHIMWE TITO</h1>
                 <h3 class="mb-4">And I'm a <span class="text-primary">Full-Stack Developer</span></h3>
                 <p class="lead mb-4">
-                    I craft exceptional digital experiences with Python, Django, 
-                    and modern frontend technologies.
+                    I design and build scalable web systems using Python and Django, 
+with a focus on backend engineering, API development, and AI-powered applications that solve real-world problems for businesses, individuals, organizations, and communities.
                 </p>
                 <div class="hero-buttons d-flex gap-3">
                     <a href="#services" class="btn btn-primary-custom">View My Work</a>
@@ -448,9 +539,9 @@
             <div class="col-lg-7" data-aos="fade-left">
                 <div class="section-header text-start mb-4">
                     <h2 class="text-start" style="color: var(--text-primary);">About Me</h2>
-                    <p class="ms-0" style="color: var(--text-secondary);">Get to know the person behind the code</p>
+                    <p class="ms-0" style="color: var(--text-secondary);">Get to know the developer creating digital solutions for businesses and communities.</p>
                 </div>
-                <p class="mb-4" style="color: var(--text-secondary);">I'm a passionate web developer specialized in Python Back-End development with Django Framework. I'm committed to staying up to date with industry trends and bringing innovative solutions to my community.</p>
+                <p class="mb-4" style="color: var(--text-secondary);">I'm a passionate web developer specialized in Python Back-End development with Django Framework and AI-Driven solution. I'm committed to staying up to date with industry trends and bringing innovative solutions to my community.</p>
                 <div class="row g-3 mb-4">
                     <div class="col-sm-6">
                         <div class="d-flex align-items-center">
@@ -495,14 +586,14 @@
     </div>
 </section>
 
-<!-- ========================================
+{% comment %} <!-- ========================================
      SKILLS SECTION
 ======================================== -->
 <section id="skills">
     <div class="container">
         <div class="section-header" data-aos="fade-up">
             <h2>Professional Skills</h2>
-            <p>Technologies and tools I master</p>
+           <p>Technologies and systems I use to build applications</p>
         </div>
         <div class="row g-4">
             <div class="col-md-6" data-aos="fade-right">
@@ -539,7 +630,7 @@
             </div>
             <div class="col-md-6" data-aos="fade-left">
                 <div class="card-glass">
-                    <h4 class="mb-4"><i class="fas fa-server text-primary me-2"></i> Backend</h4>
+                    <h4 class="mb-4"><i class="fas fa-server text-primary me-2"></i>Backend Engineering</h4>
                     <div class="skill-item">
                         <div class="skill-info">
                             <span>Python</span>
@@ -571,7 +662,141 @@
             </div>
         </div>
     </div>
+</section> {% endcomment %}
+<!-- ========================================
+     SKILLS SECTION - NO PERCENTAGES, CLEAN MODERN DESIGN
+     Focuses on expertise levels and practical application
+======================================== -->
+<section id="skills" class="py-5">
+    <div class="container">
+        <div class="section-header text-center mb-5">
+            <h2 class="fw-bold">Tools and Technologies</h2>
+            <p class="text-muted">Tools and technologies I use to design and build solutions that solve real-world problems</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Frontend Card -->
+            <div class="col-md-6">
+                <div class="skill-card h-100 p-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="skill-icon me-3">
+                            <i class="fas fa-code fa-2x"></i>
+                        </div>
+                        <h3 class="h4 mb-0 fw-semibold">Frontend Development</h3>
+                    </div>
+                    
+                    <div class="skill-list">
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-medium">HTML5 / CSS3</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-pill">Advanced</span>
+                            </div>
+                            <div class="skill-description small text-muted">Semantic HTML, Flexbox, Grid, CSS animations, responsive design</div>
+                        </div>
+                        
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-medium">JavaScript (ES6+)</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-pill">Client-Side Logic & Interaction</span>
+                            </div>
+                            <div class="skill-description small text-muted">Handling user interactions, dynamic content updates, and communication with backend APIs</div>
+                        </div>
+                        
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-medium">Bootstrap 5</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-pill">UI Framework & Rapid Development</span>
+                            </div>
+                            <div class="skill-description small text-muted">Creating responsive layouts and professional interfaces quickly using pre-built components</div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-note mt-3 pt-2 border-top">
+                        <small class="text-muted">
+                            <i class="fas fa-check-circle text-success me-1"></i> 
+                            Built: Portfolio websites, admin dashboards, responsive landing pages
+                        </small>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Backend Card -->
+            <div class="col-md-6">
+                <div class="skill-card h-100 p-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="skill-icon me-3">
+                            <i class="fas fa-server fa-2x"></i>
+                        </div>
+                        <h3 class="h4 mb-0 fw-semibold">Backend Engineering</h3>
+                    </div>
+                    
+                    <div class="skill-list">
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-medium">Python</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-pill">Core Backend Logic</span>
+                            </div>
+                            <div class="skill-description small text-muted">Building application logic, data processing systems, and backend services</div>
+                        </div>
+                        
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-medium">Django Framework</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-pill">Web Application Architecture</span>
+                            </div>
+                            <div class="skill-description small text-muted">Designing scalable web applications, managing databases, user authentication, and API development</div>
+                        </div>
+                        
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-medium">Machine Learning</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-pill"> Predictive models & Data Processing</span>
+                            </div>
+                            <div class="skill-description small text-muted">Developing data-driven features and integrating predictive models into web applications</div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-note mt-3 pt-2 border-top">
+                        <small class="text-muted">
+                            <i class="fas fa-check-circle text-success me-1"></i> 
+                            Built: E-commerce APIs, blog platforms, authentication systems, data processing tools
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Additional Skills Row (Optional) -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="skill-card p-4">
+                    <h4 class="mb-3"><i class="fas fa-tools me-2 text-primary"></i> Other Tools & Technologies</h4>
+                    <div class="d-flex flex-wrap gap-2">
+                         <span class="tech-tag">Linux (Ubuntu)</span>
+                        <span class="tech-tag">Git & GitHub</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">REST APIs</span>
+                       
+        
+                        <span class="tech-tag">Figma</span>
+                    
+                        <span class="tech-tag">Adobe Photoshop</span>
+                         <span class="tech-tag">Adobe Premier pro</span>
+                            <span class="tech-tag">Adobe InDesign</span>
+                    </div>
+                    
+                    <div class="mt-3 pt-2 border-top">
+                        <small class="text-muted">
+                            <i class="fas fa-info-circle me-1"></i>
+                           I use these tools and technologies to build efficient solutions that address real-world challenges for businesses and individuals.
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
+
 
 <!-- ========================================
      RESUME SECTION
@@ -590,12 +815,13 @@
                         <h3 class="mb-0">Education</h3>
                     </div>
                     <div class="mb-4">
-                        <h5>Bachelor's in Computer Science</h5>
+                        <h5>Bachelor's degree in Computer Science</h5>
                         <p class="text-primary mb-1">2021 - 2025</p>
-                        <p class="mb-0">University of Rwanda (CST), Kigali</p>
+                        <p class="mb-0">University of Rwanda,
+                            <br>College of Science and Technology (CST), Kigali</p>
                     </div>
                     <div class="mb-4">
-                        <h5>Professional Certificate in MCE</h5>
+                        <h5>Diploma (A2) in MCE</h5>
                         <p class="text-primary mb-1">2017 - 2019</p>
                         <p class="mb-0">GS Mater Dei Nyanza</p>
                     </div>
@@ -643,7 +869,7 @@
     <div class="container">
         <div class="section-header" data-aos="fade-up">
             <h2>What I Do</h2>
-            <p>Services I provide to help your business grow</p>
+            <p>Services I provide to help you or your business grow</p>
         </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
@@ -652,7 +878,7 @@
                         <i class="fas fa-laptop-code"></i>
                     </div>
                     <h4>Web Development</h4>
-                    <p class="mb-0">Modern, responsive websites using Django, Python, and Bootstrap</p>
+                    <p class="mb-0">Designing and developing modern, responsive web applications with scalable backend systems to solve real-world problems for businesses, organizations, and individuals.</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
@@ -661,16 +887,19 @@
                         <i class="fas fa-palette"></i>
                     </div>
                     <h4>Graphic Design</h4>
-                    <p class="mb-0">Professional logos, banners, and marketing materials</p>
+                    <p class="mb-0"><p class="mb-0">
+I create professional business materials and documents such as flyers, marketing assets, letterheads, invoices, and other essential tools that support business operations and branding.
+</p></p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
                 <div class="card-glass text-center">
                     <div class="service-icon mx-auto">
-                        <i class="fas fa-wordpress"></i>
+                        <i class="fas fa-tools"></i>
                     </div>
                     <h4>Computer maintenance</h4>
-                    <p class="mb-0">Custom WordPress themes and plugins development</p>
+                    <p class="mb-0">Providing hardware and software support, including troubleshooting, hardware replacement, software installation, antivirus setup, and basic network support.
+</p></p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
@@ -679,16 +908,18 @@
                         <i class="fas fa-stream"></i>
                     </div>
                     <h4>Live Streaming</h4>
-                    <p class="mb-0">Professional streaming solutions with OBS & vMix</p>
+                    <p class="mb-0">Live Streaming services for meetings, events, podcasts, and training sessions.</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
                 <div class="card-glass text-center">
                     <div class="service-icon mx-auto">
-                        <i class="fas fa-tools"></i>
+                       <i class="fas fa-chalkboard-teacher"></i>
                     </div>
                     <h4>ICT Training & Support</h4>
-                    <p class="mb-0">Computer maintenance and troubleshooting</p>
+                    <p class="mb-0"><p class="mb-0">
+Practical ICT training and support in software applications such as Excel, Photoshop, InDesign, and more. I also offer computer skills training, troubleshooting, and system maintenance for individuals and organizations.
+</p></p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
@@ -728,7 +959,7 @@
                         <i class="fas fa-envelope fa-2x text-primary me-3"></i>
                         <div>
                             <h5 class="mb-1">Email</h5>
-                            <p class="mb-0">titeishimwe@gmail.com</p>
+                            <p class="mb-0">titonishimwe@gmail.com</p>
                         </div>
                     </div>
                     <div class="d-flex align-items-center mb-4">
